@@ -18,15 +18,6 @@
 ###  Senior Software Engineer.
 ###  26 years, love technology, games and stuff.
 ###  Always looking for new experiences and solutions and pioneering new technologies and challenges.
-
-
-
-<div align="center" class="stats">
-  <a href="https://github.com/Albuquerque-David">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=albuquerque-david&show_icons=true&theme=radical&include_all_commits=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=albuquerque-david&layout=compact&langs_count=10&theme=radical"/>
-</div>
-&nbsp;
   
   # Technologies
 <div align="center">
