@@ -15,8 +15,8 @@
 
 # **About Me:**
 ###  Computer Scientist.
-###  Backend Software Engineer and FullStack Web Developer.
-###  25 years, love technology, games and stuff.
+###  Senior Software Engineer.
+###  26 years, love technology, games and stuff.
 ###  Always looking for new experiences and solutions and pioneering new technologies and challenges.
 
 
